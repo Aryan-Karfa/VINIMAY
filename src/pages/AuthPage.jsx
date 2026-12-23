@@ -47,7 +47,7 @@ export default function AuthPage() {
         <div className="flex-1 w-full max-w-[440px]">
           <form className="flex flex-col gap-5 w-full mt-4" onSubmit={handleSignIn}>
             <InputField 
-              label="EMAIL" 
+              label="EMAIL [demouser@mail.com]" 
               placeholder="demouser@mail.com" 
               type="email"
               value={email}
@@ -55,7 +55,7 @@ export default function AuthPage() {
             />
 
             <InputField 
-              label="PASSWORD" 
+              label="PASSWORD [DemoUser123]" 
               placeholder="••••••••" 
               type={showPassword ? "text" : "password"}
               value={password}
